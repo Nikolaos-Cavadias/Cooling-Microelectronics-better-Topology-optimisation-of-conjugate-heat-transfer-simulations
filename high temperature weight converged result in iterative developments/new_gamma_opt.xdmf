@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<Xdmf Version="3.0">
+  <Domain>
+    <Grid GridType="Collection" CollectionType="Temporal" Name="gamma">
+      <Grid Name="gamma_0" GridType="Uniform">
+        <Topology NumberOfElements="359720" TopologyType="Triangle" NodesPerElement="3">
+          <DataItem Dimensions="359720 3" NumberType="UInt" Format="HDF">new_gamma_opt.h5:gamma/gamma_0/mesh/topology</DataItem>
+        </Topology>
+        <Geometry GeometryType="XY">
+          <DataItem Dimensions="180560 2" Format="HDF">new_gamma_opt.h5:gamma/gamma_0/mesh/geometry</DataItem>
+        </Geometry>
+        <Time Value="0.000000" />
+        <Attribute ItemType="FiniteElementFunction" ElementFamily="CG" ElementDegree="1" ElementCell="triangle" Name="gamma" Center="Other" AttributeType="Scalar">
+          <DataItem Dimensions="1079160 1" NumberType="UInt" Format="HDF">new_gamma_opt.h5:gamma/gamma_0/cell_dofs</DataItem>
+          <DataItem Dimensions="180560 1" NumberType="Float" Format="HDF">new_gamma_opt.h5:gamma/gamma_0/vector</DataItem>
+          <DataItem Dimensions="359721 1" NumberType="UInt" Format="HDF">new_gamma_opt.h5:gamma/gamma_0/x_cell_dofs</DataItem>
+          <DataItem Dimensions="359720 1" NumberType="UInt" Format="HDF">new_gamma_opt.h5:gamma/gamma_0/cells</DataItem>
+        </Attribute>
+      </Grid>
+    </Grid>
+  </Domain>
+</Xdmf>
